@@ -1,0 +1,8 @@
+{
+    "model_version": "2.0",
+    "algorithm": "RandomForestClassifier",
+    "accuracy": 0.794180269694819,
+    "precision": 0.648936170212766,
+    "recall": 0.4893048128342246,
+    "f1": 0.5579268292682927
+}
