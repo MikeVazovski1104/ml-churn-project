@@ -1,0 +1,7 @@
+{
+    "dataset_name": "Telco Customer Churn",
+    "dataset_version": "1.0",
+    "source": "Kaggle",
+    "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+    "sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91"
+}
