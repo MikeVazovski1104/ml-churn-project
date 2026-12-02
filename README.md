@@ -12,7 +12,7 @@ Telco Customer Churn, Kaggle.
 
 ## Алгоритм
 
-Logistic Regression.
+Logistic Regression - базовая модель (v1.1); сравнение алгоритмов см. в reports/experiment_report.md.
 
 ## Метрики
 
